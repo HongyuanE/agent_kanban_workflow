@@ -1,0 +1,6 @@
+{
+  "name": "agent_kanban_workflow",
+  "version": "0.1.0",
+  "description": "File-based Kanban board + AI session-continuity loop for any repo. Scaffolds a board, reconciles it deterministically, and keeps every session resumable.",
+  "author": { "name": "Hongyuan" }
+}
