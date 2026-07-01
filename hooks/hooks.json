@@ -10,9 +10,20 @@
         { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/livelog_precompact.py\"", "timeout": 25 }
       ]}
     ],
+    "PostToolUse": [
+      { "matcher": "ExitPlanMode", "hooks": [
+        { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/append_planmode.py\"", "timeout": 10 }
+      ]},
+      { "matcher": "Write", "hooks": [
+        { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/append_planfile.py\"", "timeout": 10 }
+      ]}
+    ],
     "Stop": [
       { "hooks": [
         { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/autoboard_stop.py\"", "timeout": 10 }
+      ]},
+      { "hooks": [
+        { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/capture_backstop.py\"", "timeout": 10 }
       ]}
     ]
   }
