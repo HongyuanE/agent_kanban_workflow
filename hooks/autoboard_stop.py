@@ -20,7 +20,7 @@ Three gates, all must pass before we spawn the worker:
   1. ENABLED  - default ON; disabled by creating .claude/autoboard/OFF.
   2. COOLDOWN - at most one auto-run per COOLDOWN_MIN minutes.
   3. BOARD DIRTY - only run when there are uncommitted changes under
-                   Ourcafe_Documents/AI_Agile/.
+                   agile-board/.
 
 Safety: FAIL-OPEN. Any error -> exit 0 (allow stop). The cooldown stamp is
 written *before* spawning, so a slow/failing worker cannot cause a re-spawn
