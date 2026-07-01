@@ -13,7 +13,7 @@ convention-driven. Please keep it that way.
 
 ## Development setup
 ```bash
-git clone https://github.com/OWNER/agent_kanban_workflow
+git clone https://github.com/HongyuanE/agent_kanban_workflow
 cd agent_kanban_workflow
 python -m unittest discover -s templates/board-skeleton/_scripts -p 'test_*.py'
 python -m unittest discover -s hooks -p 'test_*.py'

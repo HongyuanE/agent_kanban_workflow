@@ -5,6 +5,6 @@
   "author": { "name": "Hongyuan" },
   "license": "MIT",
   "keywords": ["kanban", "agile", "workflow", "jira", "session-continuity", "productivity"],
-  "homepage": "https://github.com/OWNER/agent_kanban_workflow",
-  "repository": "https://github.com/OWNER/agent_kanban_workflow"
+  "homepage": "https://github.com/HongyuanE/agent_kanban_workflow",
+  "repository": "https://github.com/HongyuanE/agent_kanban_workflow"
 }

@@ -2,7 +2,7 @@
 
 > A Claude Code plugin that turns any repository into a **file-based Kanban board** with an **AI session-continuity loop** — so your agent plans on a board, never loses context between sessions, and no work ever escapes tracking.
 
-[![version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/OWNER/agent_kanban_workflow/releases)
+[![version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/HongyuanE/agent_kanban_workflow/releases)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-8A63D2)](https://docs.claude.com/en/docs/claude-code)
 [![tests](https://img.shields.io/badge/tests-43%20passing-brightgreen)](#testing)
@@ -45,7 +45,7 @@ Requires [Claude Code](https://docs.claude.com/en/docs/claude-code) and Python 3
 
 ```bash
 # Add the plugin (from the marketplace, or a local clone):
-/plugin marketplace add OWNER/agent_kanban_workflow
+/plugin marketplace add HongyuanE/agent_kanban_workflow
 /plugin install agent_kanban_workflow
 ```
 
