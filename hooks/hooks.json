@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "matcher": "*", "hooks": [
+        { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/session_boot.py\"", "timeout": 15 }
+      ]}
+    ],
+    "PreCompact": [
+      { "matcher": "*", "hooks": [
+        { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/livelog_precompact.py\"", "timeout": 25 }
+      ]}
+    ],
+    "Stop": [
+      { "hooks": [
+        { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/autoboard_stop.py\"", "timeout": 10 }
+      ]}
+    ]
+  }
+}
