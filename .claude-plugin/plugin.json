@@ -1,6 +1,10 @@
 {
   "name": "agent_kanban_workflow",
-  "version": "0.1.0",
-  "description": "File-based Kanban board + AI session-continuity loop for any repo. Scaffolds a board, reconciles it deterministically, and keeps every session resumable.",
-  "author": { "name": "Hongyuan" }
+  "version": "1.0.0",
+  "description": "File-based Kanban board + AI session-continuity loop for any repo. Scaffolds a board, reconciles it deterministically, captures every plan as cards, and mirrors to Jira.",
+  "author": { "name": "Hongyuan" },
+  "license": "MIT",
+  "keywords": ["kanban", "agile", "workflow", "jira", "session-continuity", "productivity"],
+  "homepage": "https://github.com/OWNER/agent_kanban_workflow",
+  "repository": "https://github.com/OWNER/agent_kanban_workflow"
 }
